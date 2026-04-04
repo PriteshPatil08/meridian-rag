@@ -30,3 +30,12 @@ CI pipelines enforce the same quality gates on every machine in the world — a 
 
 ## Step 9 — CLAUDE.md & LEARNING-SO-FAR.md
 `CLAUDE.md` is the instruction set for your AI collaborator — writing it forces you to articulate the rules of your project explicitly, which is valuable even without AI tooling.
+
+## Step 10 — GitHub Actions CI Pipeline
+CI pipelines are not a luxury — they are the immune system of a codebase; without them, bad code merges silently and compounds into technical debt.
+
+## Step 11 — python-dotenv & .env.example
+`.env.example` is a self-documenting contract of every secret and config knob the system needs — it lets any developer onboard without asking "what env vars do I need?"
+
+## Step 12 — Pydantic Settings Config
+`pydantic-settings` turns raw environment strings into a fully typed, validated, singleton config object — catching misconfiguration at startup rather than mid-request.
